@@ -1,0 +1,9 @@
+apiVersion: app.mydomain.com/v1
+kind: MyApp
+metadata:
+  labels:
+    app.kubernetes.io/name: operator-sdk-demo1
+    app.kubernetes.io/managed-by: kustomize
+  name: myapp-sample
+spec:
+  # TODO(user): Add fields here
